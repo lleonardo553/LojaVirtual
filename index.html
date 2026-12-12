@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ESCALA — Loja de infoprodutos: cursos completos em marketing digital, IA, finanças, idiomas e desenvolvimento. Garanta seu acesso com garantia de 7 dias.">
+  <meta name="theme-color" content="#0c0916">
+  <title>ESCALA · Infoprodutos que escalam</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23ffc24b'/%3E%3Cpath d='M6 18 12 6l6 12' stroke='%232b1400' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <!-- Barra promocional -->
+  <div class="promo-bar" aria-hidden="true">
+    <div class="promo-track" id="promo-track">
+      <span><span class="dot"></span>Acesso imediato após a compra</span>
+      <span><span class="dot"></span>Garantia de 7 dias</span>
+      <span><span class="dot"></span>PIX com até 5% de desconto</span>
+      <span><span class="dot"></span>Mais de 120 mil alunos ativos</span>
+      <span><span class="dot"></span>Infoprodutos com atualização vitalícia</span>
+    </div>
+  </div>
+
+  <!-- Cabeçalho -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#/" aria-label="ESCALA — página inicial">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#2b1400" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19 12 5l8 14"/><path d="M8.5 13.5h7"/></svg>
+        </span>
+        <span class="brand-name">ESCALA<small>Infoprodutos</small></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#/" data-nav="home">Início</a>
+        <a href="#/loja" data-nav="loja">Loja</a>
+        <a href="#/favoritos" data-nav="favoritos">Favoritos</a>
+        <a href="#/afiliados" data-nav="afiliados">Afiliados</a>
+      </nav>
+
+      <div class="header-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="header-search" placeholder="Buscar infoprodutos..." aria-label="Buscar na loja">
+      </div>
+
+      <a class="icon-btn" href="#/favoritos" aria-label="Ver favoritos">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+        <span class="icon-badge" id="fav-badge" aria-hidden="true"></span>
+      </a>
+
+      <button class="icon-btn" data-action="open-cart" aria-label="Abrir carrinho de compras">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+        <span class="icon-badge" id="cart-badge" aria-hidden="true"></span>
+      </button>
+
+      <button class="icon-btn burger" data-action="open-mobile-nav" aria-label="Abrir menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Navegação mobile -->
+  <div class="overlay" id="mobile-nav-overlay"></div>
+  <aside class="mobile-nav" id="mobile-nav" aria-label="Menu móvel">
+    <div class="burger-row">
+      <span class="brand-name" style="font-size:1.1rem">ESCALA</span>
+      <button class="icon-btn close" data-action="close-mobile-nav" aria-label="Fechar menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Seções">
+      <a class="nav-link" href="#/">Início <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></a>
+      <a class="nav-link" href="#/loja">Loja <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></a>
+      <a class="nav-link" href="#/favoritos">Favoritos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></a>
+      <a class="nav-link" href="#/afiliados">Afiliados <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></a>
+      <a class="nav-link" href="#/checkout">Carrinho e checkout <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></a>
+    </nav>
+    <div style="margin-top:auto">
+      <button class="btn btn-primary btn-block" data-action="open-cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:18px;height:18px"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+        Ver carrinho
+      </button>
+      <p style="text-align:center;color:var(--muted-2);font-size:.74rem;margin-top:.7rem">ESCALA · infoprodutos que escalam</p>
+    </div>
+  </aside>
+
+  <!-- Conteúdo da SPA -->
+  <main id="app"></main>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="container footer-main">
+      <div class="footer-about">
+        <a class="brand" href="#/" style="margin-bottom:.4rem">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#2b1400" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19 12 5l8 14"/><path d="M8.5 13.5h7"/></svg>
+          </span>
+          <span class="brand-name">ESCALA<small>Infoprodutos</small></span>
+        </a>
+        <p>Cursos e materiais completos em marketing digital, inteligência artificial, finanças e desenvolvimento — com atualizações vitalícias e garantia de 7 dias.</p>
+        <div class="socials">
+          <button class="social" data-action="social" aria-label="Instagram (demonstração)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.6" cy="6.4" r="0.9" fill="currentColor" stroke="none"/></svg>
+          </button>
+          <button class="social" data-action="social" aria-label="YouTube (demonstração)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24 24 0 0 1 0-10 2.45 2.45 0 0 1 1.65-1.65C5.4 3.6 9 3 12 3s6.6.6 7.85 2.35A2.45 2.45 0 0 1 21.5 7a24 24 0 0 1 0 10 2.45 2.45 0 0 1-1.65 1.65C18.6 20.4 15 21 12 21s-6.6-.6-7.85-2.35A2.45 2.45 0 0 1 2.5 17z"/><polygon points="10 9 15 12 10 15 10 9"/></svg>
+          </button>
+          <button class="social" data-action="social" aria-label="TikTok (demonstração)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+          </button>
+        </div>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#/">Início</a></li>
+          <li><a href="#/loja">Loja de infoprodutos</a></li>
+          <li><a href="#/favoritos">Favoritos</a></li>
+          <li><a href="#/afiliados">Programa de afiliados</a></li>
+          <li><a href="#/checkout">Finalizar compra</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Institucional</h4>
+        <ul>
+          <li><a href="#/afiliados">Programa de afiliados</a></li>
+          <li><a href="#/loja">Produtos</a></li>
+          <li><a href="#/">Garantia de 7 dias</a></li>
+          <li><a href="#/">Sobre a ESCALA</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <p style="color:var(--muted);font-size:.85rem;line-height:1.6;margin-bottom:.8rem">Receba novidades, cupons e conteúdo exclusivo toda semana.</p>
+        <form id="newsletter-form" class="news-form" novalidate>
+          <input type="email" placeholder="Seu melhor e-mail" aria-label="Seu e-mail" required>
+          <button type="submit" aria-label="Assinar newsletter">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+          </button>
+        </form>
+        <div class="payment-chips"><span>PIX</span><span>VISA</span><span>MASTERCARD</span><span>ELO</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container" style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center">
+        <p>© 2026 ESCALA · CNPJ 00.000.000/0001-00 · Todos os direitos reservados</p>
+        <span class="demo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg> Loja de demonstração — sem pagamentos reais</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Drawer do carrinho -->
+  <div class="overlay" id="cart-overlay"></div>
+  <aside class="drawer" id="cart-drawer" aria-label="Carrinho de compras"></aside>
+
+  <!-- Toasts -->
+  <div id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+  <!-- Confetti -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
